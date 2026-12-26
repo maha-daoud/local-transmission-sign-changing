@@ -86,7 +86,7 @@ The animation illustrates the numerical solution and its cross-section at $y=0.5
 
 ![Solution and cross-sectional profiles](Results/critical_contrast.gif)
 
-The animation represents a variation of the coefficient contrast, not a time evolution. At $\kappa=-1$, no linear solve is performed: the homogeneous problem has a nontrivial kernel, and the chosen source is incompatible with it.
+The animation represents a variation of the coefficient contrast. At $\kappa=-1$, no linear solve is performed: the homogeneous problem has a nontrivial kernel, and the chosen source is incompatible with it.
 
 ### Amplification Near the Critical Contrast
 
