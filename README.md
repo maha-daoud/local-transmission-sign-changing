@@ -12,8 +12,8 @@ We consider the local transmission problem
 
 $$
 \begin{cases}
--\operatorname{div}(\sigma\nabla u)=f & \text{in }\Omega,\\
-u=0 & \text{on }\partial\Omega,
+-\mathrm{div}(\sigma\nabla u)=f & \text{in }\Omega,\\
+u=0 & \text{on }\partial\Omega.
 \end{cases}
 $$
 
